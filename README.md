@@ -2,7 +2,7 @@
 
 A small app that scores every inbound demo request, routes it, tags the workload, and drafts the first reply, so a seller only spends time where a human changes the outcome.
 
-Concept by Kyle O'Donnell for the Railway AE, Startups role. Not a Railway product. Every company and person in `sample_data.py` is made up.
+Concept by Kyle O'Donnell. Every company and person in `sample_data.py` is made up.
 
 ## What it does
 
