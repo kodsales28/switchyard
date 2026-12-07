@@ -1,0 +1,28 @@
+"""Made-up inbound requests. Every company and person here is fictional."""
+
+SAMPLES = [
+    dict(name="Priya Natarajan", email="priya@ledgerloop.example", company="LedgerLoop", role="CTO",
+         team_size=35, current_host="AWS (ECS)", monthly_spend=7800, timeline="this quarter",
+         message="We run our API and Postgres on ECS and the bill keeps climbing. Our first bank customer is asking for SOC 2 and SSO before they sign. Need to know if Railway can handle that."),
+    dict(name="Marcus Bell", email="marcus@tinyforms.example", company="Tinyforms", role="Solo founder",
+         team_size=1, current_host="Heroku", monthly_spend=60, timeline="exploring",
+         message="Small Next.js app plus a Postgres database. Heroku feels expensive for what it is. Just curious."),
+    dict(name="Ana Ruiz", email="ana@agentdesk.example", company="AgentDesk", role="Co-founder",
+         team_size=12, current_host="Render", monthly_spend=2400, timeline="this month",
+         message="We run customer support agents with background workers, a queue and a vector store. Render cold starts are hurting us and we're scaling fast after our seed."),
+    dict(name="Tom Okafor", email="tom@clipmill.example", company="Clipmill", role="Senior engineer",
+         team_size=8, current_host="GCP", monthly_spend=1500, timeline="exploring",
+         message="Video processing jobs plus a small API. Mostly batch work at night. Looking at options."),
+    dict(name="Hannah Schulz", email="hannah@carepath.example", company="CarePath Health", role="VP of Engineering",
+         team_size=80, current_host="Azure", monthly_spend=14000, timeline="this quarter",
+         message="Patient scheduling platform. We need a HIPAA BAA, audit logs and an SLA before we can move anything. Interested in bring your own cloud."),
+    dict(name="Leo Park", email="leo@quietpixel.example", company="Quiet Pixel", role="Founder",
+         team_size=3, current_host="Vercel + Supabase", monthly_spend=300, timeline="this week",
+         message="Built our MVP with Claude Code. Need somewhere to run a FastAPI backend with Redis and cron jobs. Launching next week."),
+    dict(name="Sofia Marino", email="sofia@routewise.example", company="Routewise", role="Head of Platform",
+         team_size=45, current_host="Kubernetes on AWS", monthly_spend=4200, timeline="this quarter",
+         message="Our small platform team spends half its time on k8s upgrades. Want preview environments per PR and less YAML. Django API, Postgres, Redis, Celery workers."),
+    dict(name="Jay Patel", email="jay@ghostkitchen.example", company="Ghost Kitchen Co", role="Developer",
+         team_size=5, current_host="DigitalOcean", monthly_spend=150, timeline="exploring",
+         message="Rails app with a Postgres database. Wondering how pricing works for a small team."),
+]
